@@ -234,11 +234,10 @@ const ContactUs: React.FC = () => {
                         <img
                           src={social.icon}
                           alt=""
-                          width={20}
-                          height={20}
-                          className="filter brightness-0 invert opacity-90"
+                          className="w-6 h-6 filter brightness-0 invert opacity-90"
                           aria-hidden="true"
                         />
+
                       </div>
                       <span className="text-xs text-gray-300 group-hover:text-gray-200 transition-colors duration-200">
                         {social.name}
